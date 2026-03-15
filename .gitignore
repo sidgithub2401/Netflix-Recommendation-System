@@ -1,0 +1,5 @@
+venv/
+netflix/
+models/
+*.pkl
+.gitattributes
